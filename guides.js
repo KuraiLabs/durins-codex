@@ -1,9 +1,10 @@
-/* Add or edit guide entries here. The archive updates automatically. */
+/* Add or edit guide entries here. Published entries link to articles; planned entries are labelled clearly. */
 window.GUIDES = [
-  { title: "Understanding Elemental Reactions", category: "Combat", icon: "✧", description: "A starting point for understanding the reactions that shape combat in Teyvat.", readTime: "6 min read", status: "Coming soon" },
-  { title: "Building Your First Team", category: "Characters", icon: "♢", description: "Learn the roles characters can fill and how to build a team that works together.", readTime: "5 min read", status: "Coming soon" },
-  { title: "Artifacts: The Essentials", category: "Progression", icon: "❖", description: "Main stats, substats, set bonuses and what to focus on as you progress.", readTime: "7 min read", status: "Coming soon" },
-  { title: "A Beginner's Guide to Wishes", category: "Progression", icon: "✦", description: "Understand banners, pity, guarantees and the basics of planning your wishes.", readTime: "5 min read", status: "Coming soon" },
-  { title: "Exploration & Daily Progress", category: "Exploration", icon: "⌖", description: "A practical overview of exploration, daily activities and useful resources.", readTime: "4 min read", status: "Coming soon" },
-  { title: "Energy, Bursts & Rotation Basics", category: "Combat", icon: "◈", description: "Why Energy Recharge matters and how to make your team's rotations smoother.", readTime: "6 min read", status: "Coming soon" }
+  { id: "seven-elements", title: "The Seven Elements of Teyvat", category: "Foundations", level: "Beginner", icon: "✧", description: "Meet the seven elements and learn the basic language of combat.", readTime: "5 min read", status: "Read guide", published: true },
+  { id: "elemental-reactions", title: "Understanding Elemental Reactions", category: "Combat", level: "Beginner", icon: "✧", description: "Discover what happens when elements interact, and why reactions matter.", readTime: "6 min read", status: "Planned", published: false },
+  { id: "building-first-team", title: "Building Your First Team", category: "Characters", level: "Beginner", icon: "♢", description: "Learn character roles and how to make four characters work together.", readTime: "5 min read", status: "Planned", published: false },
+  { id: "artifacts-essentials", title: "Artifacts: The Essentials", category: "Progression", level: "Beginner", icon: "❖", description: "Understand main stats, substats, set bonuses and early priorities.", readTime: "7 min read", status: "Planned", published: false },
+  { id: "wishes-guide", title: "A Beginner's Guide to Wishes", category: "Progression", level: "Beginner", icon: "✦", description: "Understand banners, pity, guarantees and planning your wishes.", readTime: "5 min read", status: "Planned", published: false },
+  { id: "exploration-daily", title: "Exploration & Daily Progress", category: "Exploration", level: "Beginner", icon: "⌖", description: "A practical introduction to exploration, daily activities and resources.", readTime: "4 min read", status: "Planned", published: false },
+  { id: "energy-rotations", title: "Energy, Bursts & Rotation Basics", category: "Combat", level: "Intermediate", icon: "◈", description: "Learn why Energy Recharge matters and how to plan smoother rotations.", readTime: "6 min read", status: "Planned", published: false }
 ];
