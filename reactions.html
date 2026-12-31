@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111012">
+  <meta name="description" content="Understand the seven elements and every major elemental, Lunar and Stellar reaction in Genshin Impact.">
+  <title>Elemental Reactions — Durin's Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="durin-crest.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Durin's Codex home"><img class="brand-mark" src="durin-crest.png" alt=""><span><strong>Durin's Codex</strong><small>AN ARCHIVE OF TEYVAT</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav"><a href="index.html#home">Home</a><a class="active" href="index.html#archive">The Archive</a><a href="index.html#about">About</a></nav>
+  </header>
+  <main class="article-page">
+    <a class="back-link" href="index.html#archive">← Back to the archive</a>
+    <section class="article-hero">
+      <div class="eyebrow"><span></span> COMBAT · FIELD GUIDE</div>
+      <h1>Understanding<br><em>Elemental Reactions.</em></h1>
+      <p class="article-lead">The elements are the foundation of combat in Teyvat. Learn what each one brings, how they combine, and where Lunar and Stellar reactions fit into the picture.</p>
+      <div class="article-meta"><span>✧ BEGINNER FRIENDLY</span><span>6–8 MIN READ</span><span>UPDATED FOR VERSION 7.0</span></div>
+    </section>
+
+    <section class="article-section">
+      <div class="article-heading"><div class="eyebrow"><span></span> THE FOUNDATIONS</div><h2>The seven elements</h2><p>Applying an element leaves an elemental aura on an opponent for a short time. Applying a compatible second element can trigger a reaction. Each element has its own role in that system.</p></div>
+      <div class="element-grid">
+        <article class="element-card pyro"><span class="element-symbol">♨</span><h3>Pyro</h3><p>Fire. Combines with Hydro and Cryo for powerful amplifying hits, with Electro for explosive area damage, and with Dendro for damage over time.</p><small>VAPORIZE · MELT · OVERLOADED · BURNING</small></article>
+        <article class="element-card hydro"><span class="element-symbol">◒</span><h3>Hydro</h3><p>Water. A flexible enabler that pairs with Pyro, Cryo, Electro and Dendro to create some of the game's most useful reactions.</p><small>VAPORIZE · FROZEN · ELECTRO-CHARGED · BLOOM</small></article>
+        <article class="element-card electro"><span class="element-symbol">ϟ</span><h3>Electro</h3><p>Lightning. Works with Hydro for repeated damage, Cryo for Physical resistance reduction, and Dendro for Quicken-based damage.</p><small>ELECTRO-CHARGED · SUPERCONDUCT · QUicken</small></article>
+        <article class="element-card cryo"><span class="element-symbol">❄</span><h3>Cryo</h3><p>Ice. Can amplify damage with Pyro, control enemies with Hydro, and reduce Physical resistance when combined with Electro.</p><small>MELT · FROZEN · SUPERCONDUCT</small></article>
+        <article class="element-card anemo"><span class="element-symbol">〰</span><h3>Anemo</h3><p>Wind. Swirls Pyro, Hydro, Electro or Cryo to spread that element to nearby enemies. Often helps groups and can enable resistance-reducing support effects.</p><small>SWIRL</small></article>
+        <article class="element-card geo"><span class="element-symbol">⬡</span><h3>Geo</h3><p>Earth. Reacts with Pyro, Hydro, Electro or Cryo to create Crystallize shards, which can be picked up for elemental shields.</p><small>CRYSTALLIZE</small></article>
+        <article class="element-card dendro"><span class="element-symbol">❋</span><h3>Dendro</h3><p>Nature. Combines with Hydro to create Dendro Cores, and with Electro to create the Quicken state. It can also react with Pyro to keep dealing damage.</p><small>BURNING · BLOOM · QUICKEN</small></article>
+      </div>
+      <p class="note-box"><strong>Remember:</strong> Anemo and Geo generally react with an element already applied to the enemy; they do not create an aura of their own in the usual way. Physical damage is separate from the seven elements.</p>
+    </section>
+
+    <section class="article-section">
+      <div class="article-heading"><div class="eyebrow"><span></span> STANDARD REACTIONS</div><h2>How elements interact</h2><p>These are the core reactions used across Teyvat. Think of this as a quick reference for what happens when two compatible elements meet.</p></div>
+      <div class="reaction-list">
+        <article class="reaction-row"><div class="reaction-pair"><b class="p">Pyro</b><i>+</i><b class="h">Hydro</b></div><div><h3>Vaporize</h3><p>Amplifies the triggering hit. Hydro triggering on Pyro gets the larger multiplier; Pyro triggering on Hydro gets the smaller one.</p></div><span class="reaction-type">AMPLIFY</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="p">Pyro</b><i>+</i><b class="c">Cryo</b></div><div><h3>Melt</h3><p>Amplifies the triggering hit. Pyro triggering on Cryo gets the larger multiplier; Cryo triggering on Pyro gets the smaller one.</p></div><span class="reaction-type">AMPLIFY</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="p">Pyro</b><i>+</i><b class="e">Electro</b></div><div><h3>Overloaded</h3><p>Creates a strong Pyro explosion that deals area damage and can knock lighter enemies away.</p></div><span class="reaction-type">DAMAGE · AoE</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="h">Hydro</b><i>+</i><b class="e">Electro</b></div><div><h3>Electro-Charged</h3><p>Deals repeated Electro damage over time. The affected enemy can help spread the effect to nearby wet enemies.</p></div><span class="reaction-type">DAMAGE · DoT</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="c">Cryo</b><i>+</i><b class="e">Electro</b></div><div><h3>Superconduct</h3><p>Deals a small area of Cryo damage and reduces enemies' Physical RES, making Physical damage more effective.</p></div><span class="reaction-type">UTILITY</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="h">Hydro</b><i>+</i><b class="c">Cryo</b></div><div><h3>Frozen</h3><p>Freezes many enemies in place for a short time. Heavy attacks can trigger Shatter, dealing bonus Physical damage and ending the freeze.</p></div><span class="reaction-type">CONTROL</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="a">Anemo</b><i>+</i><b>Pyro / Hydro / Electro / Cryo</b></div><div><h3>Swirl</h3><p>Deals additional Anemo damage and spreads the swirled element to nearby opponents. It is a key way to spread elemental application.</p></div><span class="reaction-type">SPREAD</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="g">Geo</b><i>+</i><b>Pyro / Hydro / Electro / Cryo</b></div><div><h3>Crystallize</h3><p>Creates a shard of the triggering element. Picking it up grants a shield that absorbs damage from that element more effectively.</p></div><span class="reaction-type">DEFENCE</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="d">Dendro</b><i>+</i><b class="p">Pyro</b></div><div><h3>Burning</h3><p>Applies a burning effect that deals repeated Pyro damage while the reaction is maintained.</p></div><span class="reaction-type">DAMAGE · DoT</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="d">Dendro</b><i>+</i><b class="h">Hydro</b></div><div><h3>Bloom</h3><p>Creates Dendro Cores. They explode after a short delay, dealing Dendro damage; too many cores on the field will cause older ones to burst.</p></div><span class="reaction-type">CORE</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="d">Dendro</b><i>+</i><b class="e">Electro</b></div><div><h3>Quicken</h3><p>Creates a temporary state on the enemy. While it lasts, further Electro or Dendro hits can trigger Aggravate or Spread.</p></div><span class="reaction-type">SETUP</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="e">Electro</b><i>+</i><b>Dendro aura</b></div><div><h3>Aggravate</h3><p>Adds a flat damage bonus to the triggering Electro hit. It rewards frequent Electro application.</p></div><span class="reaction-type">ADD-ON DAMAGE</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="d">Dendro</b><i>+</i><b>Quicken aura</b></div><div><h3>Spread</h3><p>Adds a flat damage bonus to the triggering Dendro hit, much like Aggravate does for Electro.</p></div><span class="reaction-type">ADD-ON DAMAGE</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="e">Electro</b><i>+</i><b class="d">Dendro Core</b></div><div><h3>Hyperbloom</h3><p>Electro transforms a Dendro Core into a homing projectile that targets an enemy and deals Dendro damage.</p></div><span class="reaction-type">CORE · DAMAGE</span></article>
+        <article class="reaction-row"><div class="reaction-pair"><b class="p">Pyro</b><i>+</i><b class="d">Dendro Core</b></div><div><h3>Burgeon</h3><p>Pyro makes a Dendro Core explode immediately in a larger area, dealing Dendro damage. Keep your team clear of the blast.</p></div><span class="reaction-type">CORE · AoE</span></article>
+      </div>
+      <p class="note-box"><strong>A useful distinction:</strong> Vaporize and Melt multiply the hit that triggers them. Most other reactions deal their own reaction damage or provide a separate effect. Elemental Mastery is important for many reaction types, but not every reaction scales in the same way.</p>
+    </section>
+
+    <section class="article-section special-section">
+      <div class="article-heading"><div class="eyebrow"><span></span> MOONSIGN MECHANICS</div><h2><em>Lunar</em> reactions</h2><p>Lunar reactions are special versions of familiar interactions. They require the right character/passive in your party; simply combining the elements is not enough.</p></div>
+      <div class="special-grid">
+        <article class="special-card"><div class="special-symbol">☾</div><span class="special-elements">HYDRO + ELECTRO</span><h3>Lunar-Charged</h3><p>Builds on Electro-Charged. Triggering it creates a thundercloud that repeatedly strikes nearby enemies affected by both Hydro and Electro, adding steady Lunar damage.</p></article>
+        <article class="special-card"><div class="special-symbol">☾</div><span class="special-elements">HYDRO + DENDRO</span><h3>Lunar-Bloom</h3><p>Builds on Bloom. It still creates Dendro Cores, while also generating Verdant Dew over time. Certain character abilities use that resource for enhanced attacks.</p></article>
+        <article class="special-card"><div class="special-symbol">☾</div><span class="special-elements">HYDRO + GEO</span><h3>Lunar-Crystallize</h3><p>A special Hydro and Geo interaction that creates Moondrifts. After enough triggers, the Moondrifts deal Lunar damage to nearby opponents.</p></article>
+      </div>
+      <p class="note-box"><strong>In short:</strong> Lunar-Charged adds recurring thundercloud damage, Lunar-Bloom adds a team resource alongside Dendro Cores, and Lunar-Crystallize creates Moondrifts. Their availability depends on specific character passives and team conditions.</p>
+    </section>
+
+    <section class="article-section special-section">
+      <div class="article-heading"><div class="eyebrow"><span></span> STELLAR LINCHPIN MECHANICS</div><h2><em>Stellar</em> reactions</h2><p>Stellar Glimmer reactions are another special family, centred on Cryo interactions. They also require characters whose passives enable them.</p></div>
+      <div class="special-grid two">
+        <article class="special-card"><div class="special-symbol">✧</div><span class="special-elements">CRYO + ELECTRO</span><h3>Stellar-Conduct</h3><p>Builds on Superconduct. It creates a Polestar Field with a Starlight Prism, providing team benefits and reducing nearby enemies' Physical RES. Certain characters gain enhanced abilities inside the field.</p></article>
+        <article class="special-card"><div class="special-symbol">✧</div><span class="special-elements">CRYO + ANEMO</span><h3>Stellar Swirl</h3><p>A special Cryo and Anemo interaction that creates a Stellar Vortex. It deals additional Cryo damage, with repeated triggers strengthening the effect before a final burst.</p></article>
+      </div>
+      <p class="note-box"><strong>In short:</strong> Stellar-Conduct creates a field that supports the team, while Stellar Swirl focuses on repeated Cryo damage through its vortex. These are not automatically available to every Cryo or Anemo team.</p>
+    </section>
+
+    <section class="article-section takeaway">
+      <div class="eyebrow"><span></span> PUTTING IT TOGETHER</div><h2>What should you remember?</h2>
+      <div class="takeaway-grid"><p><b>1.</b> Apply an element, then combine it with a compatible one to trigger a reaction.</p><p><b>2.</b> Reactions have different jobs: amplify hits, deal extra damage, control enemies, spread elements or provide utility.</p><p><b>3.</b> Lunar and Stellar reactions are special systems that need specific character passives; they are not universal replacements for the standard reactions.</p></div>
+      <a class="button button-primary" href="index.html#archive">Return to the archive <span>↗</span></a>
+    </section>
+    <section class="sources"><strong>Further reading</strong><a href="https://wiki.hoyolab.com/pc/genshin/entry/10450" target="_blank" rel="noopener">HoYoWiki · Lunar Reactions</a><a href="https://keqingmains.com/misc/lunar-reactions/" target="_blank" rel="noopener">KeqingMains · Lunar Reaction Guide</a><a href="https://keqingmains.com/misc/stellar/" target="_blank" rel="noopener">KeqingMains · Stellar Glimmer Guide</a></section>
+  </main>
+  <footer><a class="footer-brand" href="index.html">✦ DURIN'S CODEX</a><span>Fan-made Genshin Impact resource. Not affiliated with HoYoverse.</span><span>BUILT FOR THE CURIOUS.</span></footer>
+  <script>
+    const toggle=document.getElementById("menuToggle"),nav=document.getElementById("mainNav");
+    toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));});
+  </script>
+</body>
+</html>
