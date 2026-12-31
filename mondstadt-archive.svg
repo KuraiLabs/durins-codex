@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Mondstadt at dusk</title><desc id="desc">A dreamy illustrated skyline inspired by Mondstadt, with its cathedral, windmills, city rooftops and the great tree.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#171a30"/><stop offset=".55" stop-color="#39334d"/><stop offset="1" stop-color="#8b5960"/></linearGradient>
+ <linearGradient id="glow" x2="0" y2="1"><stop stop-color="#f1c98d" stop-opacity=".75"/><stop offset="1" stop-color="#d88e79" stop-opacity="0"/></linearGradient>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#77718b"/><stop offset="1" stop-color="#29283b"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1200" height="760" fill="url(#sky)"/>
+<circle cx="850" cy="210" r="155" fill="#e7b98c" opacity=".16" filter="url(#soft)"/>
+<circle cx="850" cy="210" r="74" fill="#f0d1a5" opacity=".72"/>
+<g fill="none" stroke="#e9c9a1" opacity=".42" stroke-width="2"><path d="M0 190 Q230 85 440 175 T900 150 T1200 120"/><path d="M0 250 Q230 145 440 235 T900 210 T1200 180"/></g>
+<g fill="#c5a6a2" opacity=".24"><path d="M0 430 Q170 365 320 430 T650 405 T980 420 T1200 380 V760 H0Z"/></g>
+<!-- distant mountains -->
+<path d="M0 520 150 390 260 480 420 350 570 500 730 365 900 500 1040 380 1200 490V760H0Z" fill="#333247"/>
+<!-- great tree -->
+<g fill="#252b3d"><path d="M190 575 Q210 460 188 365 Q150 330 130 280 Q185 300 205 350 Q218 265 270 205 Q250 295 235 365 Q295 305 350 300 Q295 360 242 405 Q245 500 270 575Z"/><path d="M155 345 Q90 300 72 250 Q142 275 180 330M245 320 Q295 250 350 240 Q315 310 250 360"/></g>
+<g fill="#9c8992" opacity=".38"><circle cx="150" cy="300" r="65"/><circle cx="255" cy="270" r="78"/><circle cx="330" cy="310" r="55"/></g>
+<!-- city walls and houses -->
+<path d="M0 610 95 565 155 580 215 530 300 560 370 505 445 540 520 490 610 540 690 500 780 540 870 490 960 535 1050 485 1200 550V760H0Z" fill="#25283b"/>
+<g fill="url(#stone)" stroke="#b99b91" stroke-opacity=".34" stroke-width="3">
+ <path d="M350 570V410L390 365 430 410V570Z"/><path d="M410 570V455L455 420 500 455V570Z"/>
+ <path d="M470 570V390L530 330 590 390V570Z"/><path d="M555 570V440L605 400 655 440V570Z"/>
+ <path d="M630 570V350L690 285 750 350V570Z"/><path d="M720 570V430L770 390 820 430V570Z"/>
+ <path d="M800 570V395L850 345 900 395V570Z"/><path d="M895 570V450L940 415 985 450V570Z"/>
+</g>
+<!-- cathedral -->
+<g fill="#c2a5a0" stroke="#ead0b3" stroke-opacity=".55" stroke-width="3">
+ <path d="M520 465V220L545 170 570 220V465Z"/><path d="M535 220 545 100 555 220Z"/>
+ <path d="M485 465V300L505 260 525 300V465Z"/><path d="M565 465V300L585 260 605 300V465Z"/>
+ <path d="M510 465H580V385Q545 330 510 385Z"/>
+</g>
+<g fill="#292b40"><path d="M538 465V365Q545 340 552 365V465Z"/><path d="M495 465V330Q505 310 515 330V465Z"/><path d="M575 465V330Q585 310 595 330V465Z"/></g>
+<!-- windmills -->
+<g stroke="#d7b89c" stroke-width="9" stroke-linecap="round" opacity=".9">
+ <path d="M970 480V325M970 325 925 270M970 325 1020 275M970 325 930 375M970 325 1015 375"/>
+ <path d="M275 510V390M275 390 235 345M275 390 315 345M275 390 235 435M275 390 315 435"/>
+</g><g fill="#e4c8a8"><circle cx="970" cy="325" r="13"/><circle cx="275" cy="390" r="11"/></g>
+<!-- foreground -->
+<path d="M0 650 Q190 600 350 655 T700 650 T1000 625 T1200 660V760H0Z" fill="#1b2033"/>
+<g fill="#e6c69b" opacity=".65"><circle cx="105" cy="150" r="3"/><circle cx="420" cy="105" r="3"/><circle cx="1080" cy="285" r="3"/><circle cx="740" cy="95" r="2"/><circle cx="1120" cy="115" r="2"/></g>
+<path d="M0 700 Q300 650 600 700 T1200 690" fill="none" stroke="#c18e82" stroke-opacity=".45" stroke-width="2"/>
+</svg>
