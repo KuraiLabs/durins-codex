@@ -25,13 +25,16 @@
     const term = search.value.trim().toLowerCase();
     const visible = guides.filter(g => (activeCategory === "All" || g.category === activeCategory) &&
       [g.title, g.category, g.description].join(" ").toLowerCase().includes(term));
-    grid.innerHTML = visible.map(g => `
-      <article class="guide-card">
+    grid.innerHTML = visible.map(g => {
+      const tag = g.href ? "a" : "article";
+      const href = g.href ? ` href="${escapeHtml(g.href)}"` : "";
+      return `<${tag} class="guide-card"${href}>
         <div class="card-top"><span class="card-category">${escapeHtml(g.category)}</span><span class="card-icon">${escapeHtml(g.icon || "✦")}</span></div>
         <h3>${escapeHtml(g.title)}</h3>
         <p>${escapeHtml(g.description)}</p>
-        <div class="card-bottom"><span>${escapeHtml(g.readTime || "Guide")}</span><span class="read-link">${escapeHtml(g.status || "In the archive")} ↗</span></div>
-      </article>`).join("");
+        <div class="card-bottom"><span>${escapeHtml(g.readTime || "Guide")}</span><span class="read-link">${escapeHtml(g.href ? "Read guide" : (g.status || "In the archive"))} ↗</span></div>
+      </${tag}>`;
+    }).join("");
     count.textContent = visible.length + (visible.length === 1 ? " ENTRY" : " ENTRIES");
     empty.hidden = visible.length !== 0;
     grid.hidden = visible.length === 0;
