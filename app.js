@@ -1,0 +1,59 @@
+(() => {
+  const grid = document.getElementById("guideGrid");
+  const filters = document.getElementById("filters");
+  const search = document.getElementById("searchInput");
+  const count = document.getElementById("resultCount");
+  const empty = document.getElementById("emptyState");
+  const guides = window.GUIDES || [];
+  let activeCategory = "All";
+  const categories = ["All", ...new Set(guides.map(g => g.category))];
+
+  categories.forEach(category => {
+    const button = document.createElement("button");
+    button.className = "filter-btn" + (category === "All" ? " selected" : "");
+    button.textContent = category;
+    button.type = "button";
+    button.addEventListener("click", () => {
+      activeCategory = category;
+      filters.querySelectorAll("button").forEach(b => b.classList.toggle("selected", b.textContent === category));
+      render();
+    });
+    filters.appendChild(button);
+  });
+
+  function render() {
+    const term = search.value.trim().toLowerCase();
+    const visible = guides.filter(g => (activeCategory === "All" || g.category === activeCategory) &&
+      [g.title, g.category, g.description].join(" ").toLowerCase().includes(term));
+    grid.innerHTML = visible.map(g => `
+      <article class="guide-card">
+        <div class="card-top"><span class="card-category">${escapeHtml(g.category)}</span><span class="card-icon">${escapeHtml(g.icon || "✦")}</span></div>
+        <h3>${escapeHtml(g.title)}</h3>
+        <p>${escapeHtml(g.description)}</p>
+        <div class="card-bottom"><span>${escapeHtml(g.readTime || "Guide")}</span><span class="read-link">${escapeHtml(g.status || "In the archive")} ↗</span></div>
+      </article>`).join("");
+    count.textContent = visible.length + (visible.length === 1 ? " ENTRY" : " ENTRIES");
+    empty.hidden = visible.length !== 0;
+    grid.hidden = visible.length === 0;
+  }
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+  }
+  search.addEventListener("input", render);
+  document.addEventListener("keydown", event => {
+    if (event.key === "/" && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
+      event.preventDefault(); search.focus();
+    }
+    if (event.key === "Escape") search.blur();
+  });
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("mainNav");
+  toggle.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+  nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+    nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false");
+  }));
+  render();
+})();
