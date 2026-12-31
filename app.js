@@ -5,6 +5,20 @@
   const count = document.getElementById("resultCount");
   const empty = document.getElementById("emptyState");
   const guides = window.GUIDES || [];
+
+  // Keep archive navigation on the same page without adding #archive to the URL.
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", event => {
+      const targetId = link.getAttribute("href").slice(1);
+      event.preventDefault();
+      if (!targetId) {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      const target = document.getElementById(targetId);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
   let activeCategory = "All";
   const categories = ["All", ...new Set(guides.map(g => g.category))];
 
