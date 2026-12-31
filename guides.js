@@ -1,0 +1,9 @@
+/* Add or edit guide entries here. The archive updates automatically. */
+window.GUIDES = [
+  { title: "Understanding Elemental Reactions", category: "Combat", icon: "✧", description: "A starting point for understanding the reactions that shape combat in Teyvat.", readTime: "6 min read", status: "Coming soon" },
+  { title: "Building Your First Team", category: "Characters", icon: "♢", description: "Learn the roles characters can fill and how to build a team that works together.", readTime: "5 min read", status: "Coming soon" },
+  { title: "Artifacts: The Essentials", category: "Progression", icon: "❖", description: "Main stats, substats, set bonuses and what to focus on as you progress.", readTime: "7 min read", status: "Coming soon" },
+  { title: "A Beginner's Guide to Wishes", category: "Progression", icon: "✦", description: "Understand banners, pity, guarantees and the basics of planning your wishes.", readTime: "5 min read", status: "Coming soon" },
+  { title: "Exploration & Daily Progress", category: "Exploration", icon: "⌖", description: "A practical overview of exploration, daily activities and useful resources.", readTime: "4 min read", status: "Coming soon" },
+  { title: "Energy, Bursts & Rotation Basics", category: "Combat", icon: "◈", description: "Why Energy Recharge matters and how to make your team's rotations smoother.", readTime: "6 min read", status: "Coming soon" }
+];
