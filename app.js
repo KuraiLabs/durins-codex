@@ -24,13 +24,13 @@
   function render() {
     const term = search.value.trim().toLowerCase();
     const visible = guides.filter(g => (activeCategory === "All" || g.category === activeCategory) &&
-      [g.title, g.category, g.description, g.level].join(" ").toLowerCase().includes(term));
+      [g.title, g.category, g.description].join(" ").toLowerCase().includes(term));
     grid.innerHTML = visible.map(g => `
       <article class="guide-card">
-        <div class="card-top"><span class="card-category">${escapeHtml(g.category)} · ${escapeHtml(g.level || "Guide")}</span><span class="card-icon">${escapeHtml(g.icon || "✦")}</span></div>
+        <div class="card-top"><span class="card-category">${escapeHtml(g.category)}</span><span class="card-icon">${escapeHtml(g.icon || "✦")}</span></div>
         <h3>${escapeHtml(g.title)}</h3>
         <p>${escapeHtml(g.description)}</p>
-        <div class="card-bottom"><span>${escapeHtml(g.readTime || "Guide")}</span>${g.published ? `<a class="read-link" href="article.html?id=${encodeURIComponent(g.id)}">Read guide ↗</a>` : `<span class="planned-label">Planned</span>`}</div>
+        <div class="card-bottom"><span>${escapeHtml(g.readTime || "Guide")}</span><span class="read-link">${escapeHtml(g.status || "In the archive")} ↗</span></div>
       </article>`).join("");
     count.textContent = visible.length + (visible.length === 1 ? " ENTRY" : " ENTRIES");
     empty.hidden = visible.length !== 0;
