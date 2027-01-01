@@ -36,3 +36,7 @@
 /* Character archive portrait images */
 .character-card-portrait{overflow:hidden}
 .character-card-portrait img{width:100%;height:100%;display:block;object-fit:cover;object-position:center top}
+
+/* Respect the hidden state toggled by the character archive search. */
+.character-empty[hidden],
+.character-grid[hidden]{display:none!important}
