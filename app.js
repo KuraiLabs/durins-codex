@@ -5,6 +5,19 @@
   const count = document.getElementById("resultCount");
   const empty = document.getElementById("emptyState");
   const guides = window.GUIDES || [];
+  const characterGrid = document.getElementById("characterGrid");
+  const characterSearch = document.getElementById("characterSearch");
+  const characterCount = document.getElementById("characterCount");
+  const characterEmpty = document.getElementById("characterEmpty");
+  const characters = [
+    {
+      name: "The Traveler",
+      aliases: "Aether Lumine protagonist",
+      description: "Seven elements, one journey.",
+      image: "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/12/31/142453215/77d14c83c68cc40c55134c5082fa71ad_4761541532867260597.png?x-oss-process=image%2Fformat%2Cwebp",
+      href: "traveler.html"
+    }
+  ];
 
   // Keep archive navigation on the same page without adding #archive to the URL.
   document.querySelectorAll('a[href^="#"]').forEach(link => {
@@ -56,6 +69,33 @@
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
   }
+  function renderCharacters() {
+    if (!characterGrid) return;
+    const term = characterSearch.value.trim().toLowerCase();
+    const visible = characters.filter(character =>
+      [character.name, character.aliases, character.description].join(" ").toLowerCase().includes(term)
+    );
+    characterGrid.innerHTML = visible.map(character => `
+      <a class="character-card" href="${escapeHtml(character.href)}" aria-label="Open ${escapeHtml(character.name)} guide">
+        <div class="character-card-portrait">
+          <img src="${escapeHtml(character.image)}" alt="${escapeHtml(character.name)}" loading="lazy">
+        </div>
+        <div class="character-card-name">${escapeHtml(character.name)}</div>
+      </a>`).join("");
+    characterCount.textContent = visible.length + (visible.length === 1 ? " CHARACTER CATALOGUED" : " CHARACTERS CATALOGUED");
+    characterEmpty.hidden = visible.length !== 0;
+    characterGrid.hidden = visible.length === 0;
+    if (visible.length === 0 && term) {
+      characterEmpty.querySelector("h3").textContent = "No characters found.";
+      characterEmpty.querySelector("p").textContent = "Try another name or search term.";
+    } else {
+      characterEmpty.querySelector("h3").textContent = "The archive is awaiting its first entry.";
+      characterEmpty.querySelector("p").textContent = "Character portraits and dedicated guides will appear here as they are catalogued.";
+    }
+  }
+  characterSearch.addEventListener("input", renderCharacters);
+  renderCharacters();
+
   search.addEventListener("input", render);
   document.addEventListener("keydown", event => {
     if (event.key === "/" && !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) {
